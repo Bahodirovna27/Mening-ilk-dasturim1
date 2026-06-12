@@ -1,0 +1,1 @@
+# Mening-ilk-dasturim1
